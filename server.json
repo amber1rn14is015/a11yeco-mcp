@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.amber1rn14is015/a11yeco-mcp",
   "title": "A11yEco WCAG 2.2 Accessibility MCP Server",
   "description": "Audit URLs or HTML for WCAG 2.2 violations, diff baselines, and suggest contrast fixes via axe-core.",
