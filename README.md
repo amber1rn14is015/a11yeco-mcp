@@ -2,8 +2,11 @@
 
 [![npm version](https://img.shields.io/npm/v/@a11yeco/mcp.svg)](https://www.npmjs.com/package/@a11yeco/mcp)
 [![license](https://img.shields.io/npm/l/@a11yeco/mcp.svg)](https://github.com/amber1rn14is015/a11yeco-mcp/blob/main/LICENSE)
+[![Glama MCP Server](https://glama.ai/mcp/servers/amber1rn14is015/a11yeco-mcp/badges/score.svg)](https://glama.ai/mcp/servers/amber1rn14is015/a11yeco-mcp)
 
 **Official Model Context Protocol (MCP) server for accessibility.** Connect AI coding agents (Antigravity, Cursor, Claude Code, Copilot, Claude Desktop) to autonomous WCAG 2.2 accessibility auditing tools.
+
+Also listed on [Glama](https://glama.ai/mcp/servers/amber1rn14is015/a11yeco-mcp) and the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.amber1rn14is015/a11yeco-mcp).
 
 ```bash
 npx @a11yeco/mcp
