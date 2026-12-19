@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.amber1rn14is015/a11yeco-mcp",
+  "title": "A11yEco WCAG 2.2 Accessibility MCP Server",
+  "description": "Audit URLs or HTML for WCAG 2.2 violations, diff baselines, and suggest contrast fixes via axe-core.",
+  "version": "0.1.2",
+  "websiteUrl": "https://a11yeco.com/products/mcp",
+  "repository": {
+    "url": "https://github.com/amber1rn14is015/a11yeco-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@a11yeco/mcp",
+      "version": "0.1.2",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "@a11yeco/mcp",
+  "version": "0.1.2",
+  "license": "MIT",
+  "description": "A11yEco MCP Server — Model Context Protocol WCAG 2.2 accessibility server for AI coding agents",
+  "mcpName": "io.github.amber1rn14is015/a11yeco-mcp",
+  "homepage": "https://a11yeco.com/products/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amber1rn14is015/a11yeco-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amber1rn14is015/a11yeco-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "accessibility",
+    "a11y",
+    "wcag",
+    "wcag-2.2",
+    "axe-core",
+    "playwright",
+    "contrast"
+  ],
+  "bin": {
+    "a11yeco-mcp": "dist/index.js"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test dist/__tests__/*.test.js"
+  },
+  "dependencies": {
+    "@a11yeco/core": "^0.4.3",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "axe-core": "^4.10.0",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
