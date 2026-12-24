@@ -8,6 +8,7 @@ describe("getRuleExplanation", () => {
     const res = getRuleExplanation("color-contrast");
     assert.ok(res);
     assert.equal(res?.ruleId, "color-contrast");
+    assert.equal(res?.docsUrl, "https://a11yeco.com/wcag/color-contrast");
     assert.ok(res?.wcagCriteria.includes("1.4.3"));
     assert.ok(res?.remediationAdvice?.includes("4.5:1"));
   });

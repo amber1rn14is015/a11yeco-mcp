@@ -16,6 +16,7 @@ export type McpScanViolation = {
   impact: string | null;
   help: string;
   description: string;
+  docsUrl: string;
   helpUrl: string;
   wcagRefs: string[];
   nodes: {
@@ -142,6 +143,7 @@ async function executeAxeOnPage(
     impact: v.impact ?? "moderate",
     help: v.help,
     description: v.description,
+    docsUrl: `https://a11yeco.com/wcag/${encodeURIComponent(v.id)}`,
     helpUrl: v.helpUrl,
     wcagRefs: extractWcagRefs(v.tags ?? []),
     nodes: (v.nodes ?? []).map((n: any) => ({

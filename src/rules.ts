@@ -4,6 +4,7 @@ export type RuleExplanation = {
   ruleId: string;
   help: string;
   description: string;
+  docsUrl: string;
   helpUrl: string;
   wcagCriteria: string[];
   remediationAdvice?: string;
@@ -46,13 +47,16 @@ export function getRuleExplanation(ruleId: string): RuleExplanation | null {
 
   const axeMinor = ((axe as { version?: string }).version ?? "4.12").split(".").slice(0, 2).join(".");
 
+  const docsUrl = `https://a11yeco.com/wcag/${encodeURIComponent(rule.ruleId)}`;
+
   return {
     ruleId: rule.ruleId,
     help: rule.help,
     description: rule.description,
+    docsUrl,
     helpUrl: rule.helpUrl || `https://dequeuniversity.com/rules/axe/${axeMinor}/${rule.ruleId}`,
     wcagCriteria,
     remediationAdvice: COMMON_REMEDIATIONS[rule.ruleId] ??
-      "Consult the official WCAG reference or Deque guide URL for specific remediation guidance.",
+      `See the fix guide and live examples at ${docsUrl} or the axe-core reference URL.`,
   };
 }
